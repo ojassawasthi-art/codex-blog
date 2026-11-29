@@ -1,3 +1,5 @@
+> **Codex Blog:** This repo adds a Codex project skill at `.agents/skills/codex-blog/SKILL.md` and a setup guide in [README_CODEX.md](README_CODEX.md). The upstream README and source are preserved below. The original /blog commands, plugin installer, and Claude Code agents require Claude Code; use Codex prompts and the Codex skill here.
+
 <!--
   Claude Blog (claude-blog): free, open-source blog writing and SEO skill for Claude Code by Agrici Daniel.
   AI blog writer that researches current sources, writes answer-first posts, checks on-page SEO, scores every post
