@@ -195,6 +195,22 @@ The local preflight has repository-specific inputs. Review its options first wit
 
 The exact checks that run depend on the installed packages and project setup. Do not skip a blocking result silently or present an unavailable check as passed.
 
+<details>
+<summary><b>Example review summary</b> (illustrative format)</summary>
+<br />
+
+This is a sample layout, not a review of a real article:
+
+    ## Quality Review: Example Article
+    Overall: 94/100 — sample score
+    Content quality: 28/30 · SEO: 24/25 · Evidence: 14/15
+    Technical: 14/15 · AI-answer readiness: 14/15
+    Critical issues: none reported in this example
+
+A score is only meaningful when Codex actually reviewed the specific draft. Record unavailable checks and verify sources before publishing.
+
+</details>
+
 ## FAQ
 
 <details>
@@ -261,6 +277,8 @@ Content handling depends on the Codex product and tools you use. The repository 
 
 **Compatibility.** The upstream slash commands and Claude plugin are not Codex commands or plugins. Use plain language and the project skill. The specialist role files do not automatically launch separate agents.
 
+**Blog Studio.** The upstream status dashboard is a separate Claude plugin; it is not bundled as a Codex plugin here.
+
 **Integrations.** API credentials, paid services, a NotebookLM session, CMS permissions, and publishing connections are not bundled. Set them up separately and check proposed external writes before execution.
 
 </details>
@@ -273,7 +291,17 @@ The project keeps all upstream source paths and adds Codex-specific instructions
 
 ## Related projects
 
-The underlying source author maintains other projects in the [AgriciDaniel GitHub profile](https://github.com/AgriciDaniel). Codex Blog is an independent Codex adaptation; related projects may use other runtimes and should not be assumed to work in Codex without their own adapter.
+These projects belong to the upstream Claude Blog author and are listed for context. They are separate repositories; their runtimes and integrations do not become Codex features through this adaptation.
+
+| Project | What it does |
+|---|---|
+| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | SEO audits for Google and AI search |
+| [Claude Obsidian](https://github.com/AgriciDaniel/claude-obsidian) | A research assistant for connected Obsidian notes |
+| [Claude Ads](https://github.com/AgriciDaniel/claude-ads) | Paid advertising audits and workflows |
+| [Claude Banana](https://github.com/AgriciDaniel/banana-claude) | AI image generation workflows |
+| [FLOW](https://github.com/AgriciDaniel/flow) | An evidence-led SEO framework and prompt library |
+
+See the [AgriciDaniel GitHub profile](https://github.com/AgriciDaniel) for more projects.
 
 ## Documentation
 
